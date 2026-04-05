@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+  <!-- World ve Robot -->
+  <include file="$(find my_robot)/launch/world.launch"/>
+
+  <!-- Ball Chaser -->
+  <include file="$(find ball_chaser)/launch/ball_chaser.launch"/>
+
+  <!-- Kamera Goruntuleyici -->
+  <node name="rqt_image_view" pkg="rqt_image_view" type="rqt_image_view" args="/camera/rgb/image_raw"/>
+</launch>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+  <include file="$(find my_robot)/launch/world.launch"/>
+
+  <node name="drive_bot" type="drive_bot" pkg="ball_chaser" output="screen">
+  </node>
+  
+  <node name="process_image" type="process_image" pkg="ball_chaser" output="screen">
+  </node>
+
+  <node name="rqt_image_view" pkg="rqt_image_view" type="rqt_image_view" respawn="false" output="screen">
+  </node>
+</launch>
